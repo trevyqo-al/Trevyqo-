@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0a0a0a;
+  --color-obsidian-soft: #121210;
+  --color-obsidian-elevated: #181714;
+  --color-champagne: #c8a96a;
+  --color-champagne-light: #e0c78e;
+  --color-champagne-muted: #9a804d;
+  --color-ivory: #f7f4ee;
+  --color-ivory-muted: #d8d1c5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0a0a;
+    color: #f7f4ee;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #c8a96a;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c8a96a;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle metallic sheen for digital membership card */
+.trevyqo-card-surface {
+  background:
+    radial-gradient(ellipse 80% 60% at 88% 12%, rgba(200, 169, 106, 0.22), transparent 60%),
+    radial-gradient(ellipse 65% 55% at 10% 95%, rgba(200, 169, 106, 0.12), transparent 55%),
+    linear-gradient(145deg, #1b1915 0%, #0d0c0a 52%, #070706 100%);
+}
+
+.trevyqo-gold-rule {
+  background: linear-gradient(90deg, rgba(200, 169, 106, 0), rgba(200, 169, 106, 0.65), rgba(200, 169, 106, 0));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

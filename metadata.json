@@ -1,0 +1,6 @@
+{
+  "name": "TREVYQO — Livraison & Carte Digitale",
+  "description": "Comparez les offres de livraison à Abidjan au meilleur prix et accédez à la carte membre digitale TREVYQO (2 000 F CFA / 12 mois). Plus proche. Plus informé. Plus privilégié.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
